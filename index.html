@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Online Store</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#">Shop<span>Ease.</span></a>
+  <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a></nav>
+  <button class="cart-button" id="cartButton">Cart <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div><p class="eyebrow">YOUR EVERYDAY SHOPPING DESTINATION</p>
+      <h1>Find your next<br><span>favourite thing.</span></h1>
+      <p class="hero-copy">Thoughtful picks, everyday essentials and a smoother way to shop.</p>
+      <a class="primary-button" href="#products">Explore products</a></div>
+    <div class="hero-art"><div class="hero-circle"></div><div class="hero-note">Good finds.<br>Great prices.</div><span class="hero-star">✳</span></div>
+  </section>
+  <section class="products-section" id="products">
+    <div class="section-heading"><div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div>
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="All">All categories</option><option>Fashion</option><option>Accessories</option><option>Electronics</option><option>Home</option>
+      </select></div>
+    <div id="productGrid" class="product-grid"><p>Loading products...</p></div>
+  </section>
+  <section class="about" id="about"><p class="eyebrow">ABOUT SHOPEASE</p><h2>Shopping made simple.</h2>
+    <p>ShopEase is a student capstone project demonstrating a full-stack online shopping workflow using a web frontend, Python backend, database and AWS cloud services.</p></section>
+</main>
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+  <div class="cart-heading"><h2>Your cart</h2><button id="closeCart" class="close-button" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+  <div class="cart-footer"><div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <form id="checkoutForm"><input id="customerName" type="text" placeholder="Your name" required>
+      <input id="customerEmail" type="email" placeholder="Email address" required>
+      <button class="primary-button checkout-button" type="submit">Place demo order</button></form>
+    <p class="small-note">Demo checkout only. No real payment is collected.</p><p id="checkoutMessage" role="status"></p>
+  </div>
+</aside>
+<footer>© 2026 ShopEase · Student AWS Capstone Project</footer>
+<script src="/static/script.js"></script>
+</body></html>
