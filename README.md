@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-3. Visit http://127.0.0.1:5000
+3. Visit http://13.203.155.33:5000/
 
 ## Project files
 - `index.html`: frontend structure
